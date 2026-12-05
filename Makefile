@@ -1,6 +1,6 @@
 EE_BIN = bloquinhos.elf
 EE_OBJS = main.o
-EE_LIBS = -l graph, -l draw, -l math3d, -l packet -l dma -l pad -l m
+EE_LIBS = -lgraph, -ldraw, -lmath3d, -lpacket -ldma -lpad -lm
 
 all: $(EE_BIN)
 
